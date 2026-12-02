@@ -1,0 +1,121 @@
+{
+  "total_records": 120000,
+  "parquet_partitions": 8,
+  "dask_parallel_etl_seconds": 0.259,
+  "pyarrow_acero_seconds": 0.071,
+  "discretization_seconds": 0.482,
+  "java26_parallel_benchmark": {
+    "available": true,
+    "wall_seconds": 0.351,
+    "jvm_compute_ms": 255,
+    "records": 120000,
+    "groups": 15
+  },
+  "region_risk_summary": [
+    {
+      "region": "Central",
+      "risk_tier": "High",
+      "policy_count": 4132,
+      "avg_premium": 3060.51,
+      "claim_rate": 0.681
+    },
+    {
+      "region": "Central",
+      "risk_tier": "Low",
+      "policy_count": 8756,
+      "avg_premium": 2044.25,
+      "claim_rate": 0.064
+    },
+    {
+      "region": "Central",
+      "risk_tier": "Medium",
+      "policy_count": 5154,
+      "avg_premium": 2465.32,
+      "claim_rate": 0.235
+    },
+    {
+      "region": "East",
+      "risk_tier": "High",
+      "policy_count": 5049,
+      "avg_premium": 3195.52,
+      "claim_rate": 0.6942
+    },
+    {
+      "region": "East",
+      "risk_tier": "Low",
+      "policy_count": 10534,
+      "avg_premium": 2037.27,
+      "claim_rate": 0.0609
+    },
+    {
+      "region": "East",
+      "risk_tier": "Medium",
+      "policy_count": 6133,
+      "avg_premium": 2511.28,
+      "claim_rate": 0.2322
+    },
+    {
+      "region": "North",
+      "risk_tier": "High",
+      "policy_count": 6104,
+      "avg_premium": 3182.12,
+      "claim_rate": 0.682
+    },
+    {
+      "region": "North",
+      "risk_tier": "Low",
+      "policy_count": 12770,
+      "avg_premium": 2063.29,
+      "claim_rate": 0.0616
+    },
+    {
+      "region": "North",
+      "risk_tier": "Medium",
+      "policy_count": 7575,
+      "avg_premium": 2510.55,
+      "claim_rate": 0.2397
+    },
+    {
+      "region": "South",
+      "risk_tier": "High",
+      "policy_count": 6328,
+      "avg_premium": 3199.18,
+      "claim_rate": 0.6941
+    },
+    {
+      "region": "South",
+      "risk_tier": "Low",
+      "policy_count": 13609,
+      "avg_premium": 2072.48,
+      "claim_rate": 0.0588
+    },
+    {
+      "region": "South",
+      "risk_tier": "Medium",
+      "policy_count": 7707,
+      "avg_premium": 2586.28,
+      "claim_rate": 0.2389
+    },
+    {
+      "region": "West",
+      "risk_tier": "High",
+      "policy_count": 6180,
+      "avg_premium": 3181.89,
+      "claim_rate": 0.6794
+    },
+    {
+      "region": "West",
+      "risk_tier": "Low",
+      "policy_count": 12714,
+      "avg_premium": 2069.0,
+      "claim_rate": 0.057
+    },
+    {
+      "region": "West",
+      "risk_tier": "Medium",
+      "policy_count": 7255,
+      "avg_premium": 2554.95,
+      "claim_rate": 0.2323
+    }
+  ]
+}

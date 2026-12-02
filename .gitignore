@@ -1,0 +1,8 @@
+.libs/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+java/build/
+dist/
+reports/figures/.mpl_cache/

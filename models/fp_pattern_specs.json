@@ -1,0 +1,290 @@
+[
+  {
+    "name": "fp_pat_00",
+    "group": "risk",
+    "antecedents": [
+      "PastClaims=2+",
+      "PreCond=Chronic"
+    ],
+    "consequent": "RiskTier=High",
+    "confidence": 0.9579,
+    "lift": 4.1361,
+    "support": 0.1099
+  },
+  {
+    "name": "fp_pat_01",
+    "group": "risk",
+    "antecedents": [
+      "PreCond=Chronic",
+      "Smoker=Yes"
+    ],
+    "consequent": "RiskTier=High",
+    "confidence": 0.945,
+    "lift": 4.0802,
+    "support": 0.067
+  },
+  {
+    "name": "fp_pat_02",
+    "group": "risk",
+    "antecedents": [
+      "PastClaims=2+",
+      "Smoker=Yes"
+    ],
+    "consequent": "RiskTier=High",
+    "confidence": 0.9402,
+    "lift": 4.0596,
+    "support": 0.0821
+  },
+  {
+    "name": "fp_pat_03",
+    "group": "risk",
+    "antecedents": [
+      "OccRisk=High",
+      "PreCond=Chronic"
+    ],
+    "consequent": "RiskTier=High",
+    "confidence": 0.9085,
+    "lift": 3.9224,
+    "support": 0.0319
+  },
+  {
+    "name": "fp_pat_04",
+    "group": "risk",
+    "antecedents": [
+      "PastClaims=0",
+      "PreCond=None"
+    ],
+    "consequent": "RiskTier=Low",
+    "confidence": 0.8987,
+    "lift": 1.8472,
+    "support": 0.2989
+  },
+  {
+    "name": "fp_pat_05",
+    "group": "risk",
+    "antecedents": [
+      "Credit=Excellent",
+      "PreCond=None"
+    ],
+    "consequent": "RiskTier=Low",
+    "confidence": 0.8849,
+    "lift": 1.8189,
+    "support": 0.0331
+  },
+  {
+    "name": "fp_pat_06",
+    "group": "risk",
+    "antecedents": [
+      "PreCond=None",
+      "Tenure=Loyal_10y+"
+    ],
+    "consequent": "RiskTier=Low",
+    "confidence": 0.8786,
+    "lift": 1.8059,
+    "support": 0.1215
+  },
+  {
+    "name": "fp_pat_07",
+    "group": "risk",
+    "antecedents": [
+      "PreCond=None",
+      "Violations=0"
+    ],
+    "consequent": "RiskTier=Low",
+    "confidence": 0.8695,
+    "lift": 1.7871,
+    "support": 0.2655
+  },
+  {
+    "name": "fp_pat_08",
+    "group": "risk",
+    "antecedents": [
+      "PastClaims=0",
+      "PreCond=Chronic"
+    ],
+    "consequent": "RiskTier=Medium",
+    "confidence": 0.6505,
+    "lift": 2.3079,
+    "support": 0.031
+  },
+  {
+    "name": "fp_pat_09",
+    "group": "risk",
+    "antecedents": [
+      "PastClaims=1",
+      "PreCond=Mild"
+    ],
+    "consequent": "RiskTier=Medium",
+    "confidence": 0.6181,
+    "lift": 2.1929,
+    "support": 0.0612
+  },
+  {
+    "name": "fp_pat_10",
+    "group": "risk",
+    "antecedents": [
+      "PastClaims=0",
+      "Smoker=Yes"
+    ],
+    "consequent": "RiskTier=Medium",
+    "confidence": 0.5372,
+    "lift": 1.9057,
+    "support": 0.0316
+  },
+  {
+    "name": "fp_pat_11",
+    "group": "risk",
+    "antecedents": [
+      "Age=Middle_45_59",
+      "PastClaims=1"
+    ],
+    "consequent": "RiskTier=Medium",
+    "confidence": 0.5234,
+    "lift": 1.8569,
+    "support": 0.0375
+  },
+  {
+    "name": "fp_pat_12",
+    "group": "claim",
+    "antecedents": [
+      "PastClaims=0",
+      "Tenure=Loyal_10y+"
+    ],
+    "consequent": "Claim=No",
+    "confidence": 0.955,
+    "lift": 1.2818,
+    "support": 0.172
+  },
+  {
+    "name": "fp_pat_13",
+    "group": "claim",
+    "antecedents": [
+      "Age=Adult_30_44",
+      "Tenure=Loyal_10y+"
+    ],
+    "consequent": "Claim=No",
+    "confidence": 0.925,
+    "lift": 1.2415,
+    "support": 0.1063
+  },
+  {
+    "name": "fp_pat_14",
+    "group": "claim",
+    "antecedents": [
+      "Age=Adult_30_44",
+      "PastClaims=0"
+    ],
+    "consequent": "Claim=No",
+    "confidence": 0.9186,
+    "lift": 1.2329,
+    "support": 0.1658
+  },
+  {
+    "name": "fp_pat_15",
+    "group": "claim",
+    "antecedents": [
+      "Age=Adult_30_44",
+      "PreCond=None"
+    ],
+    "consequent": "Claim=No",
+    "confidence": 0.916,
+    "lift": 1.2293,
+    "support": 0.1613
+  },
+  {
+    "name": "fp_pat_16",
+    "group": "claim",
+    "antecedents": [
+      "PreCond=None",
+      "Smoker=No"
+    ],
+    "consequent": "Claim=No",
+    "confidence": 0.915,
+    "lift": 1.2281,
+    "support": 0.3593
+  },
+  {
+    "name": "fp_pat_17",
+    "group": "claim",
+    "antecedents": [
+      "OccRisk=Low",
+      "PreCond=None"
+    ],
+    "consequent": "Claim=No",
+    "confidence": 0.9117,
+    "lift": 1.2237,
+    "support": 0.2215
+  },
+  {
+    "name": "fp_pat_18",
+    "group": "claim",
+    "antecedents": [
+      "Age=Senior_60+",
+      "Smoker=Yes"
+    ],
+    "consequent": "Claim=Yes",
+    "confidence": 0.7421,
+    "lift": 2.9113,
+    "support": 0.0458
+  },
+  {
+    "name": "fp_pat_19",
+    "group": "claim",
+    "antecedents": [
+      "OccRisk=High",
+      "PastClaims=2+"
+    ],
+    "consequent": "Claim=Yes",
+    "confidence": 0.7372,
+    "lift": 2.8917,
+    "support": 0.0374
+  },
+  {
+    "name": "fp_pat_20",
+    "group": "claim",
+    "antecedents": [
+      "Age=Senior_60+",
+      "PastClaims=2+"
+    ],
+    "consequent": "Claim=Yes",
+    "confidence": 0.7083,
+    "lift": 2.7785,
+    "support": 0.0789
+  },
+  {
+    "name": "fp_pat_21",
+    "group": "claim",
+    "antecedents": [
+      "BMI=Obese",
+      "PastClaims=2+"
+    ],
+    "consequent": "Claim=Yes",
+    "confidence": 0.7007,
+    "lift": 2.7489,
+    "support": 0.0571
+  },
+  {
+    "name": "fp_pat_22",
+    "group": "claim",
+    "antecedents": [
+      "PastClaims=2+",
+      "Tenure=Mid_5_9y"
+    ],
+    "consequent": "Claim=Yes",
+    "confidence": 0.6924,
+    "lift": 2.716,
+    "support": 0.0398
+  },
+  {
+    "name": "fp_pat_23",
+    "group": "claim",
+    "antecedents": [
+      "PastClaims=2+",
+      "Violations=1"
+    ],
+    "consequent": "Claim=Yes",
+    "confidence": 0.6732,
+    "lift": 2.641,
+    "support": 0.0398
+  }
+]
